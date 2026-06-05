@@ -118,6 +118,14 @@ input,textarea,select{font-family:var(--font-body);outline:none}
 .testimonial-card__author strong{display:block;font-size:.9rem;color:var(--primary)}
 .testimonial-card__author span{font-size:.8rem;color:var(--text-light)}
 
+/* === FEEDBACK GALLERY === */
+.feedback{padding:80px 0;background:var(--white)}
+.feedback__list{display:flex;flex-direction:column;align-items:center;gap:32px;max-width:700px;margin:0 auto}
+.feedback__item{width:100%;border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-md);transition:var(--transition);border:2px solid var(--border);background:var(--bg)}
+.feedback__item:hover{box-shadow:var(--shadow-lg);transform:translateY(-4px);border-color:var(--primary-light)}
+.feedback__img{width:100%;height:auto;display:block;transition:transform .5s ease}
+.feedback__item:hover .feedback__img{transform:scale(1.02)}
+
 /* === PRICING === */
 .pricing{padding:80px 0;background:var(--white)}
 .pricing__grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;align-items:start}
@@ -207,6 +215,8 @@ input,textarea,select{font-family:var(--font-body);outline:none}
   .hero__title{font-size:2.4rem}
   .pricing-card--featured{transform:none}
   .pricing-card--featured:hover{transform:translateY(-4px)}
+  .feedback__list{max-width:600px;gap:28px}
+  .feedback{padding:60px 0}
 }
 @media(max-width:768px){
   .gallery{padding:60px 0 40px}
@@ -223,6 +233,9 @@ input,textarea,select{font-family:var(--font-body);outline:none}
   .footer__grid{grid-template-columns:1fr;gap:32px}
   .products-detail__grid{grid-template-columns:1fr}
   .section-title{font-size:1.6rem}
+  .feedback{padding:48px 0}
+  .feedback__list{max-width:100%;gap:24px}
+  .feedback__item{border-radius:var(--radius-md);border-width:1px}
 }
 @media(max-width:480px){
   html{font-size:14px}
@@ -230,4 +243,7 @@ input,textarea,select{font-family:var(--font-body);outline:none}
   .product-option{flex-wrap:wrap;gap:12px}
   .product-option__img{width:52px;height:52px}
   .hero__cta-btn{padding:14px 32px;font-size:.95rem}
+  .feedback{padding:36px 0}
+  .feedback__list{gap:16px}
+  .feedback__item{border-radius:var(--radius-sm);border:none;box-shadow:var(--shadow-sm)}
 }
